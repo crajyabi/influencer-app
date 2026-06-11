@@ -1,0 +1,6 @@
+{
+  "name": "AI Influencer Management Platform",
+  "description": "An AI-powered SaaS platform for managing Instagram creator content, analytics, CRM, and team collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

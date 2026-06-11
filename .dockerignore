@@ -1,0 +1,13 @@
+# Ignore node modules and local development assets
+node_modules
+dist
+db_store
+.env
+.env.local
+.git
+.github
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store

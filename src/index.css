@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+
+:root {
+  --nb-black: #0A0A0A;
+  --nb-lime: #CFFF47;
+  --nb-pink: #FF2D78;
+  --nb-yellow: #FFE600;
+  --nb-violet: #7000FF;
+  --nb-white: #FFFFFF;
+  --nb-paper: #F0F0F0;
+  --nb-muted: #888888;
+}
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: "Space Grotesk", sans-serif;
+  background-color: var(--nb-paper);
+  color: var(--nb-black);
+}
+
+/* --- APPLE LIQUID GLASS THEME ANIMATIONS --- */
+
+/* Hyper-realistic organic moving liquid blobs under the glass */
+@keyframes fluid-float-indigo {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1) rotate(0deg);
+  }
+  33% {
+    transform: translate(40px, -60px) scale(1.15) rotate(120deg);
+  }
+  66% {
+    transform: translate(-30px, 40px) scale(0.9) rotate(240deg);
+  }
+}
+
+@keyframes fluid-float-cyan {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1) rotate(360deg);
+  }
+  33% {
+    transform: translate(-50px, 30px) scale(0.85) rotate(240deg);
+  }
+  66% {
+    transform: translate(45px, -50px) scale(1.1) rotate(120deg);
+  }
+}
+
+@keyframes fluid-float-magenta {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(0.95);
+  }
+  50% {
+    transform: translate(30px, 50px) scale(1.2);
+  }
+}
+
+/* Smooth metal chrome sweep */
+@keyframes chrome-sweep {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Pulsing premium high-gloss micro-lens */
+@keyframes aura-pulse {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.4;
+    filter: blur(16px);
+  }
+  50% {
+    transform: scale(1.35) rotate(180deg);
+    opacity: 0.85;
+    filter: blur(24px);
+  }
+}
+
+/* Loop sweep shine overlay on active states */
+@keyframes shine-sweep {
+  0% {
+    transform: translateX(-160%) skewX(-25deg);
+  }
+  40%, 100% {
+    transform: translateX(160%) skewX(-25deg);
+  }
+}
+
+/* Liquid backgrounds with extreme blurring */
+.liquid-ambient-wrapper {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.liquid-orb-indigo {
+  position: absolute;
+  top: 15%;
+  left: 10%;
+  width: 500px;
+  height: 500px;
+
+  background: radial-gradient(
+    circle,
+    rgba(112, 0, 255, 0.22) 0%,
+    rgba(112, 0, 255, 0.06) 60%,
+    transparent 100%
+  );
+
+  border-radius: 50%;
+  filter: blur(80px);
+  animation: fluid-float-indigo 25s ease-in-out infinite;
+}yes 
+
+.liquid-orb-cyan {
+  position: absolute;
+  top: 45%;
+  right: 15%;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle,rgba(207, 255, 71, 0.20)0%,rgba(207, 255, 71, 0.05) 60%, transparent 100%);
+  border-radius: 50%;
+  filter: blur(75px);
+  animation: fluid-float-cyan 22s ease-in-out infinite;
+}
+
+.liquid-orb-magenta {
+  position: absolute;
+  bottom: 10%;
+  left: 25%;
+  width: 480px;
+  height: 480px;
+
+  background: radial-gradient(
+    circle,
+    rgba(255, 45, 120, 0.18) 0%,
+    rgba(255, 45, 120, 0.05) 55%,
+    transparent 100%
+  );
+
+  border-radius: 50%;
+  filter: blur(95px);
+  animation: fluid-float-magenta 28s ease-in-out infinite;
+}
+/* Highly saturated dot matrix grid from Apple developer landing pages */
+.tech-grid-mesh {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.015) 1.2px, transparent 1.2px);
+  background-size: 28px 28px;
+}
+
+/* Ultra premium Apple Liquid Glass card layout */
+.premium-glass-card {
+  background: #FFFFFF;
+  border: 3px solid #0A0A0A;
+  border-radius: 6px;
+  box-shadow: 8px 8px 0px #CFFF47;
+  transition: all 0.2s ease;
+}
+
+.premium-glass-card:hover {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.07) 0%,
+    rgba(255, 255, 255, 0.02) 100%
+  );
+  border-color: rgba(255, 255, 255, 0.16);
+  box-shadow: 
+    0 20px 50px rgba(0, 0, 0, 0.7),
+    0 0 35px rgba(255, 255, 255, 0.02),
+    inset 0 1px 2px rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Glass element shine effects */
+.logo-shine-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 250%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.08) 20%,
+    rgba(255, 255, 255, 0.75) 50%,
+    rgba(255, 255, 255, 0.08) 80%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: shine-sweep 3.8s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+  pointer-events: none;
+}
+
+/* Beautiful liquid refraction aura light underneath container */
+.logo-aura-glow {
+  position: absolute;
+  inset: -6px;
+  background: radial-gradient(
+    circle, 
+    rgba(56, 189, 248, 0.55) 0%, 
+    rgba(168, 85, 247, 0.35) 50%, 
+    rgba(236, 72, 153, 0.15) 80%, 
+    transparent 100%
+  );
+  border-radius: inherit;
+  z-index: -1;
+  animation: aura-pulse 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Premium Apple Liquid Glass text headers */
+.shimmer-text {
+  background: linear-gradient(
+    135deg,
+    #ffffff 10%,
+    #e2e8f0 40%,
+    #38bdf8 65%,
+    #f472b6 85%,
+    #ffffff 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: chrome-sweep 7s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Custom scrollbar adjustments for beautiful compact look */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.01);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 220, 255, 0.2);
+}
+
+/* Soft breathing element active pointer */
+@keyframes signal-ripple {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+}
+
+.pulsing-signal-ring {
+  position: relative;
+}
+.pulsing-signal-ring::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  background: inherit;
+  opacity: 0.5;
+  animation: signal-ripple 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  pointer-events: none;
+}
+
+/* Ambient bottom blur backdrop glow for modal cards */
+.modal-aura-glow {
+  filter: blur(130px);
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, rgba(139, 92, 246, 0.06) 50%, transparent 100%);
+  pointer-events: none;
+}
+

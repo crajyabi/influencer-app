@@ -1,0 +1,294 @@
+{
+  "contentPlanner": [
+    {
+      "id": "plan-1",
+      "title": "Summer Collection Launch Teaser",
+      "contentType": "Reel",
+      "scheduledAt": "2026-06-05T15:00:00.000Z",
+      "status": "scheduled",
+      "caption": "Sun's out, styles out. Get ready for the drop of the season ☀️✨ #SummerStyle #OOTD",
+      "hashtags": "#summer #launch #fashion #lifestyle #comingsoon",
+      "soundRecommended": "Club Mix - Sunrise Rhythm (128 BPM)",
+      "coverImage": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=400&q=80",
+      "audienceNotes": "Focus on rich warm tones and smooth cinematic cuts."
+    },
+    {
+      "id": "plan-2",
+      "title": "Behind-The-Scenes Workspace Tour",
+      "contentType": "Story",
+      "scheduledAt": "2026-06-03T10:00:00.000Z",
+      "status": "published",
+      "caption": "A sneak peek behind the screen where the magic happens! Drop a item that surprised you the most 💻☕ #CreatorLife #BTS",
+      "hashtags": "#workspace #behindthescenes #interiordesign #minimalist #vlog",
+      "soundRecommended": "Lo-Fi Lounge Beats",
+      "coverImage": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=80",
+      "audienceNotes": "Use interactive poll 'Workspace: Clean vs Messy?'"
+    },
+    {
+      "id": "plan-3",
+      "title": "Growth Hack Carousel: Monetization Secrets",
+      "contentType": "Carousel",
+      "scheduledAt": "2026-06-08T18:00:00.000Z",
+      "status": "draft",
+      "caption": "Stop creating for free in 2026! Here is the complete breakdown of how I transformed my 5K micro-audience into a $10K/mo brand deal engine. Swipe to check the receipts 💸📈",
+      "hashtags": "#creatorcomms #monetize #growth #branddeals #saas",
+      "soundRecommended": "Synthwave Future - Drive",
+      "coverImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=80",
+      "audienceNotes": "Add clear Call to Action on the final slide."
+    }
+  ],
+  "crmBrands": [
+    {
+      "id": "brand-1",
+      "brandName": "Aura Apparel",
+      "contactPerson": "Sarah Jenkins",
+      "status": "Negotiation",
+      "proposedValue": 2400,
+      "deliverables": "1x Dedicated Reel, 2x Story sequences",
+      "nextFollowUp": "2026-06-10",
+      "notes": "Very interested in our style niche. Demanding high resolution logo overlays.",
+      "email": "sarah@aurathreads.com",
+      "phone": "+1 (555) 321-9876",
+      "platform": "Instagram",
+      "notesLog": [
+        "Initial DM proposal sent on May 15.",
+        "Sponsorship deck reviewed by Sarah Jenkins.",
+        "Currently negotiating deliverable draft deadlines."
+      ]
+    },
+    {
+      "id": "brand-2",
+      "brandName": "Luma Tech SaaS",
+      "contactPerson": "David Chen",
+      "status": "Active",
+      "proposedValue": 4500,
+      "deliverables": "3x Reel Series covering AI workflows",
+      "nextFollowUp": "2026-06-04",
+      "notes": "Reviewing script drafts today. Deliverable 1 is scheduled for mid-June.",
+      "email": "collabs@lumatech.io",
+      "phone": "+1 (555) 789-0123",
+      "platform": "TikTok",
+      "notesLog": [
+        "Signed the SLA agreement on May 28.",
+        "Received initial tech briefs for their platform tool.",
+        "Introductory sync meeting completed with script directions confirmed."
+      ]
+    },
+    {
+      "id": "brand-3",
+      "brandName": "Glow Skin Care",
+      "contactPerson": "Elena Rostova",
+      "status": "Lead",
+      "proposedValue": 1800,
+      "deliverables": "1x Instagram Post + Static Carousel",
+      "nextFollowUp": "2026-06-15",
+      "notes": "Awaiting PR package verification for content test.",
+      "email": "elena.r@glowskin.de",
+      "phone": "+49 89 201944",
+      "platform": "Instagram",
+      "notesLog": [
+        "Contacted via their PR referral link.",
+        "Requested media kit on May 29.",
+        "Awaiting shipment confirmation of serum samples."
+      ]
+    },
+    {
+      "id": "brand-4",
+      "brandName": "Nordic Watches",
+      "contactPerson": "Lars Sorensen",
+      "status": "Completed",
+      "proposedValue": 3200,
+      "deliverables": "2x Dedicated Stories with promo link",
+      "nextFollowUp": "2026-05-25",
+      "notes": "Campaign finished successfully. Exceeded target conversions.",
+      "email": "lars@nordictime.se",
+      "phone": "+46 8 123 45 67",
+      "platform": "Instagram",
+      "notesLog": [
+        "Campaign went live on May 10.",
+        "Performance metrics delivered with 4.1% CTR.",
+        "Received final payout invoice transfer."
+      ]
+    }
+  ],
+  "teamWorkspace": [
+    {
+      "id": "member-1",
+      "name": "Abinash Sahoo",
+      "role": "Elite Creator",
+      "status": "Active",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "member-3",
+      "name": "Marcus Brody",
+      "role": "Sponsorship Manager",
+      "status": "Active",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+    }
+  ],
+  "globalSettings": {
+    "niche": "Fashion & Lifestyle",
+    "instagramHandle": "@alex_vibe_creator",
+    "assistantTone": "Sophisticated / Professional AI Writer",
+    "brandColors": "Sunset Amber / Space Obsidian",
+    "supabaseConnection": "Active",
+    "captionPreset": "High engagement storytelling with formatting hook."
+  },
+  "savedCaptions": [
+    {
+      "id": "saved-1",
+      "captionText": "⚡ THE SECRETS OF MULTI-PASS DESIGN RENDERING\n\nEver wondered how top premium studios produce rich-color visual formats without huge render bottlenecks?\n\nHere are the stages in our pipeline:\n\n1️⃣ Raw Ambient Pass for base structures\n2️⃣ Bounce Glow Pass for warm, physical light spread\n3️⃣ Spectral Reflections for that final, sharp realism\n\nIt is about building deep layers, one by one. Which design tier is your focus right now? 🎨👇",
+      "styleName": "Hook-First Storytelling",
+      "hashtags": "#motiondesign #rendering #creativeworkspace #minimalist",
+      "imageAttached": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=300&q=80",
+      "savedAt": "2026-06-03T02:30:00.000Z"
+    }
+  ],
+  "savedHashtags": [
+    {
+      "id": "hashsaved-1",
+      "sourceContext": "Launch of our minimalist organic silver ring collection, photographed on light sand textures.",
+      "imageAttached": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=300&q=80",
+      "tagsByCategory": {
+        "niche": [
+          "#silverjewelry",
+          "#minimalistweddingring",
+          "#organicshapes",
+          "#sterlingsilverring"
+        ],
+        "highVolume": [
+          "#jewelrygram",
+          "#ringsofinstagram",
+          "#jewelrydesigner",
+          "#contemporarycraft"
+        ],
+        "community": [
+          "#handcraftedwithlove",
+          "#consciousluxury",
+          "#indiedesigners"
+        ],
+        "aesthetic": [
+          "#minimaliststyle",
+          "#earthytones",
+          "#sandaesthetic",
+          "#scandivibe"
+        ]
+      },
+      "viralScore": 84,
+      "viralInsights": "The neutral tones and organic metallic subject are highly compatible with Pinterest-to-Instagram styled microblogs, drawing high organic saves.",
+      "savedAt": "2026-06-03T02:45:00.000Z"
+    }
+  ],
+  "savedSongMatches": [
+    {
+      "id": "songsaved-1",
+      "imagePreview": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=300&q=80",
+      "description": "Launch of our organic silver ring collection on sand",
+      "detectedFactors": {
+        "mood": "Earthy, minimalist, serene, modern",
+        "scene": "Studio setting with rustic sand texture",
+        "emotion": "Tranquility, elegance",
+        "colors": [
+          "#E2D5C3",
+          "#7A7A7A",
+          "#FFFFFF"
+        ],
+        "weather": "Warm natural afternoon daylight",
+        "activity": "Product photography"
+      },
+      "songRecommendations": [
+        {
+          "title": "Sunset Lover",
+          "artist": "Petit Biscuit",
+          "genre": "Electronic / Ambient",
+          "matchScore": 94,
+          "suggestedOffset": "0:24 mark",
+          "reason": "The gentle, organic acoustic riffs highlight natural textures beautifully."
+        },
+        {
+          "title": "Gymnopédie No.1 (Lofi Edit)",
+          "artist": "Erik Satie",
+          "genre": "Lofi Beats",
+          "matchScore": 89,
+          "suggestedOffset": "0:12 mark",
+          "reason": "Creates an intimate, quiet-luxury gallery vibe for showcase reels."
+        }
+      ],
+      "trendingReelsSongs": [
+        {
+          "title": "Birds of a Feather",
+          "artist": "Billie Eilish",
+          "trendStrength": "Very High",
+          "matchScore": 88
+        }
+      ],
+      "audioMoodMatchScore": 91,
+      "vibeDescription": "Earthy Quiet Luxury",
+      "transitionSuggestions": [
+        "Slow zoom-ins matching the smooth fade of vocal entries",
+        "Soft cross-dissolves at 0:24 corresponding with light leaks"
+      ],
+      "savedAt": "2026-06-03T03:10:00.000Z"
+    }
+  ],
+  "reels": [
+    {
+      "id": "reel-1",
+      "title": "Morning Brew Brew Aesthetic - Cozy Lo-Fi",
+      "category": "Vlog",
+      "status": "Published",
+      "scheduledAt": "2026-06-01T08:00:00.000Z",
+      "videoUrl": "https://images.unsplash.com/photo-1510972527409-cef19039728b?auto=format&fit=crop&w=300&q=80",
+      "videoName": "morning_brew.mp4",
+      "videoSize": "18.5 MB",
+      "videoDuration": 15,
+      "aspectRatio": "9:16",
+      "caption": "The start of something beautiful. Embracing early summer light with slow sips. Cozy lofi beats forever in our cups.",
+      "hashtags": "#morningcoffee #lofi #aestheticvlog #creativemornings",
+      "audioTrack": "Cozy Sunrise - Lofi Airs",
+      "reelsViews": 3209,
+      "reelsLikes": 412,
+      "notes": "Synced with a light leak transition inside the Sonic Vision Aligner.",
+      "uploadedAt": "2026-05-31T20:20:00.000Z"
+    },
+    {
+      "id": "reel-2",
+      "title": "Summer Dress Outfit Transitions",
+      "category": "Fashion",
+      "status": "Ready",
+      "scheduledAt": "2026-06-04T12:00:00.000Z",
+      "videoUrl": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=300&q=80",
+      "videoName": "fashion_transition_ready.mp4",
+      "videoSize": "28.1 MB",
+      "videoDuration": 12,
+      "aspectRatio": "9:16",
+      "caption": "3 ways to style linen this season. Simple cuts, earthy neutrals, and gold details.",
+      "hashtags": "#summerneutral #aestheticfashion #linenoutfit #styletips",
+      "audioTrack": "Birds of a Feather - Billie Eilish",
+      "reelsViews": 0,
+      "reelsLikes": 0,
+      "notes": "Needs dual story links when published.",
+      "uploadedAt": "2026-06-02T11:00:00.000Z"
+    },
+    {
+      "id": "reel-3",
+      "title": "How to Build a Neon workspace in React",
+      "category": "Education",
+      "status": "Draft",
+      "scheduledAt": "2026-06-08T15:30:00.000Z",
+      "videoUrl": null,
+      "videoName": "neon_developer_unprocessed.mov",
+      "videoSize": "84.9 MB",
+      "videoDuration": 30,
+      "aspectRatio": "9:16",
+      "caption": "Draft setup for our tech workflow. Explaining ambient lighting and neon custom cards.",
+      "hashtags": "#techlife #officedesign #webdev #productivitycoding",
+      "audioTrack": "Midnight City - M83",
+      "reelsViews": 0,
+      "reelsLikes": 0,
+      "notes": "Run background music through high-energy filter triggers.",
+      "uploadedAt": "2026-06-03T01:15:00.000Z"
+    }
+  ]
+}
